@@ -1,0 +1,1 @@
+cas d'utilisation: diagramme des classes
